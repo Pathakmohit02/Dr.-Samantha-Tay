@@ -1,0 +1,88 @@
+.services {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.services h2 {
+  font-size: 32px;
+  color: #2b675b;
+  margin-bottom: 40px;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card {
+  background-color: #f0f7f5;
+  border-radius: 12px;
+  padding: 30px;
+  width: 280px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #2b675b;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #4a776a;
+  line-height: 1.6;
+}
+
+
+
+
+.services-subtitle {
+  font-size: 1.12rem;
+  color: #333;
+  margin-bottom: 38px;
+  font-weight: 300;
+}
+
+.card-img {
+  width: 110px;
+  height: 110px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+  margin: 0 auto 23px auto;
+  box-shadow: 0 6px 20px 0 rgba(0,0,0,0.12);
+  background-color: #d4ede7;
+}
+
+.services-btn {
+  margin: 40px auto 0 auto;
+  padding: 12px 36px;
+  border: 1px solid #222;
+  background: #fff;
+  color: #222;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  display: block;
+}
+
+.services-btn:hover {
+  background: #38ada9;
+  color: #fff;
+  border-color: #38ada9;
+}
+
+@media (max-width: 900px) {
+  .card-img {
+    width: 72px;
+    height: 72px;
+  }
+}

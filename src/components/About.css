@@ -1,0 +1,156 @@
+.about-section {
+  background-color: #f6faf9;
+  padding: 60px 0;
+}
+
+.about-container {
+  display: flex;
+  align-items: stretch; 
+  justify-content: center;
+  max-width: 1050px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(60, 108, 87, 0.08), 0 2px 4px rgba(60, 108, 87, 0.04);
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+.about-photo-wrapper {
+  flex: 0 0 340px;
+  width: 340px;
+  height: 100%;
+  background: #e8f0ec;
+  display: flex;
+}
+
+.about-photo {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  border-radius: 0 0 28px 0;
+  display: block;
+}
+
+.about-content {
+  flex: 1;
+  padding: 42px 42px 42px 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-content h2 {
+  font-size: 2.1rem;
+  color: #385c48;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: #425c51;
+  font-size: 1.09rem;
+  line-height: 1.75;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 950px) {
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .about-photo-wrapper {
+    width: 100%;
+    height: 330px;
+    border-radius: 18px 18px 0 0;
+    margin-bottom: 0;
+  }
+  .about-photo {
+    width: 100%;
+    height: 100%;
+    border-radius: 18px 18px 0 0;
+  }
+  .about-content {
+    padding: 35px 22px;
+  }
+}
+
+
+.about-photo-wrapper {
+  flex: 0 0 340px;
+  width: 340px;
+  height: 100%;
+  background: #e8f0ec;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+}
+
+.about-photo-footer {
+  width: 100%;
+  padding: 18px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-doctor-name {
+  margin-bottom: 13px;
+  font-weight: 600;
+  font-size: 1.12rem;
+  color: #385c48;
+  letter-spacing: 0.1px;
+}
+
+.about-photo-btn-group {
+  display: flex;
+  gap: 11px;
+}
+
+.about-btn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #4a8c75;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+
+.about-btn:hover,
+.about-btn:focus {
+  background: #366356;
+}
+
+.about-btn-secondary {
+  background: #e7f5f1;
+  color: #225344;
+  border: 1px solid #b8ded5;
+}
+
+.about-btn-secondary:hover,
+.about-btn-secondary:focus {
+  background: #d2ebe5;
+}
+
+@media (max-width: 950px) {
+  .about-photo-footer {
+    padding: 12px 0 0 0;
+  }
+  .about-btn {
+    padding: 8px 14px;
+    font-size: 0.98rem;
+  }
+  .about-photo-wrapper {
+    align-items: center;
+  }
+}
+
+
+
+
+

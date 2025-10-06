@@ -1,0 +1,128 @@
+    .hero {
+    background-image: url("/images/ssc.png");
+    min-height: 89vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    }
+
+
+    .hero-content {
+    max-width: 700px;
+    }
+
+    .hero h1 {
+    font-size: 48px;
+    color: black;
+    margin-bottom: 20px;
+    }
+
+    .hero button {
+    background-color: #2b675b;
+    color: white;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    }
+
+    .hero button:hover {
+    background-color: #58a192;
+    }
+
+
+    
+
+.hero h1 {
+  font-size: 48px;
+  color: black;
+  margin-bottom: 50px;
+  text-shadow: 1px 1px 6px rgba(255,255,255,0.8);
+}
+
+
+
+
+
+.fixed-social-icons {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 1000;
+}
+
+.fixed-social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  color: white;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: none;
+  box-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+  transition: background-color 0.3s ease;
+}
+
+.fixed-social-icons a:hover {
+  background-color: rgb(88, 162, 226);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    background: none;
+    min-height: 100vh;
+    padding: 0;
+    position: relative;
+  }
+
+  .hero::before {
+    content: "";
+    display: block;
+    width: 100vw;
+    height: 200px;
+    background: url("/images/ssc.png") center/cover no-repeat;
+  }
+
+  .hero-content {
+    background: #fff;
+    border-radius: 32px 32px 0 0;
+    margin-top: 0;
+     padding-top: 34px;
+    box-shadow: 0 -2px 24px rgba(24,32,44,0.07);
+    padding: 40px 20px 28px 20px;
+    max-width: 100vw;
+    width: 100vw;
+    z-index: 1;
+    position: relative;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+    margin-bottom: 18px;
+  }
+
+  .hero button {
+    width: 100%;
+    font-size: 1rem;
+    border-radius: 22px;
+    padding: 14px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    background-image: none !important;
+  }
+}
